@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_ATLAS_URI}
+  main:
+    web-application-type: servlet
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+google:
+  places:
+    apiKey: ${GOOGLE_PLACES_API_KEY}
+    baseUrl: https://maps.googleapis.com/maps/api/place
